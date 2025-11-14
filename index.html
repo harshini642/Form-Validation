@@ -1,0 +1,51 @@
+<html>
+    <head></head>
+    <title>Form Validation</title>
+    <body>
+        <h1>Sport Form</h1>
+        <label>Name</label>
+        <input type="text" id="name">
+        <span id="nameError"></span>
+        <br>
+        <br>
+        <label>Age</label>
+        <input type="text" id="age">
+        <span id="ageError"></span>
+        <br>
+        <br>
+        <label>Sport</label>
+        <input type="text" id="sport">
+        <span id="sportError"></span>
+        <br>
+        <br>
+        <button onclick="check()">Submit</button>
+    </body>
+    <script>
+        function check(){
+            var name=document.getElementById("name").value;
+            var age=document.getElementById("age").value;
+            var sport=document.getElementById("sport").value;
+            if(name==""){
+                document.getElementById("nameError").innerHTML="Name is required"
+            }
+            else{
+                document.getElementById("nameError").innerHTML=""
+            }
+
+            if(age==""){
+                document.getElementById("ageError").innerHTML="Age is required"
+            }
+            else{
+                document.getElementById("ageError").innerHTML=""
+            }
+
+            if(sport==""){
+                document.getElementById("sportError").innerHTML="Type of sport is required"
+            }
+            else{
+                document.getElementById("sportError").innerHTML=""
+            }
+
+        }
+    </script>
+</html>
